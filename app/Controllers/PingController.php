@@ -9,16 +9,13 @@ use Nette\Application\Responses\TextResponse;
 
 /**
  * API for ping/pong
- *
- * @ApiRoute(
- * 	"/api/ping",
- * 	methods={
- * 		"GET"="run"
- * 	},
- *  presenter="Ping",
- *  format="plain"
- * )
  */
+#[ApiRoute(
+	'/api/ping',
+	presenter: 'Ping',
+	methods: ['GET' => 'run'],
+	format: 'plain',
+)]
 final class PingController extends AbstractController
 {
 
