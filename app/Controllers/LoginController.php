@@ -9,16 +9,13 @@ use Nette\Application\Responses\JsonResponse;
 
 /**
  * API for logging users in
- *
- * @ApiRoute(
- * 	"/api/login",
- * 	methods={
- * 		"POST"="run"
- * 	},
- *  presenter="Login",
- *  format="json"
- * )
  */
+#[ApiRoute(
+	'/api/login',
+	presenter: 'Login',
+	methods: ['POST' => 'run'],
+	format: 'json',
+)]
 final class LoginController extends AbstractController
 {
 
